@@ -4,8 +4,10 @@ macropad-backups
 *.lck
 *history*
 *.log
+*autosave*
 
 # FreeCAD
 *.FCBak
+
 #   Step-Up
 *.kicad_pcb-bak
