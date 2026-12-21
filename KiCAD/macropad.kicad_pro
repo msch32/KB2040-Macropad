@@ -532,7 +532,7 @@
       {
         "clearance": 0.4,
         "name": "VCC",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "pcb_color": "rgba(255, 38, 209, 0.000)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.5,
@@ -551,7 +551,7 @@
       },
       {
         "netclass": "VCC",
-        "pattern": "*RAW*"
+        "pattern": "*5V"
       }
     ]
   },
