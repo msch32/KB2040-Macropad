@@ -532,11 +532,13 @@
       {
         "clearance": 0.4,
         "name": "VCC",
-        "pcb_color": "rgba(255, 38, 209, 0.000)",
+        "pcb_color": "rgb(255, 80, 233)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.5,
-        "tuning_profile": ""
+        "tuning_profile": "",
+        "via_diameter": 0.7,
+        "via_drill": 0.5
       }
     ],
     "meta": {
